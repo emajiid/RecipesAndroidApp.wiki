@@ -1,1 +1,5 @@
-Welcome to the RecipesAndroidApp wiki!
+# Recipe:
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
