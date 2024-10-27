@@ -1,5 +1,5 @@
-# Recipe:
+# Recipe(Model):
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Holds all Ingredients| Ingredient  |
+
